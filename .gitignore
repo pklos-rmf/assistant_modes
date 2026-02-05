@@ -1,0 +1,15 @@
+# PHP
+vendor/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Docker
+docker-compose.override.yml

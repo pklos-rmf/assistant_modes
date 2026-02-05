@@ -1,0 +1,55 @@
+---
+description: Project standards and conventions for the PHP Hello World application
+globs: **/*
+---
+
+# Project Standards
+
+## Overview
+
+This is a PHP Hello World application running on Apache with Docker. Follow these standards when working on this codebase.
+
+## Technology Stack
+
+- PHP 8.3
+- Apache web server
+- Docker & Docker Compose
+
+## PHP Coding Standards
+
+- Follow PSR-12 coding style
+- Use meaningful variable and function names
+- Add PHPDoc comments for functions and classes
+- Use type declarations for function parameters and return types
+- Prefer strict comparison operators (`===`, `!==`)
+
+## File Organization
+
+```
+src/           # PHP application source files
+Dockerfile     # Container image definition
+docker-compose.yml  # Local development setup
+```
+
+## Docker Guidelines
+
+- Keep the Dockerfile minimal and focused
+- Use official PHP images as base
+- Mount source files as volumes during development for live reload
+- Use `docker-compose` for local development
+- Do not commit sensitive data or environment-specific configs
+
+## Development Workflow
+
+1. Make changes to files in `src/`
+2. Changes are reflected immediately (volume mount)
+3. Test at http://localhost:8080
+4. Commit changes with descriptive messages
+
+## When Making Changes
+
+- **IMPORTANT** If you're asked to refactor into another technology stack, please adjust both Cursor and Copilot AI Agent configuration files, and then proceed with the refactoring accordingly
+- Test all changes locally with `docker-compose up`
+- Ensure PHP files have no syntax errors
+- Keep the Hello World example simple and educational
+- Update README.md if adding new features or changing setup steps
