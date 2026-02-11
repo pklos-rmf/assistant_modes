@@ -1,6 +1,7 @@
 # PHP Hello World
 
-A simple PHP Hello World application running on Apache with Docker.
+A simple PHP Hello World application running on Apache with Docker. 
+That should be refactored to JS.
 
 ## Prerequisites
 
